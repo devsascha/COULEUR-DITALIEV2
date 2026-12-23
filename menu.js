@@ -221,7 +221,7 @@ const CARTE = {
         { nom: "Vin rosé au pichet", prix: { "1/4": 3.00, "1/2": 5.00 }, allergenes: "sulfites" },
         { nom: "Soda, jus de fruits, eau gazeuse (boîte 33 cl)", prix: 2.00, allergenes: null },
         { nom: "Café", prix: 1.50, allergenes: null },
-        { nom: "Verre de vin", prix: 2.00, allergenes: "sulfites" }
+        { nom: "Verre de vin", prix: 2.50, allergenes: "sulfites" }
       ]
     }
   ]
