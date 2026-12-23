@@ -26,7 +26,7 @@ const RESTAURANT = {
   adresse: "Centre commercial Clos Jacquin, rue du Gl Giraud, 31200 Toulouse",
   horaires: [
     "Ouvert 7j/7 sauf dimanche midi",
-    "11h30 – 14h30 et 18h30 – 22h30"
+    "11h30 – 14h30 et 18h30 – 23h30"
   ],
   infos: [
     "Salle climatisée et terrasse",
